@@ -5,52 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0b63c5da-fef0-496f-b1e7-44a1783ebeb5" name="Changes" comment="initial commit">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ArgumenDefault.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Array2Dimen.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ArrayListOf.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ArrayMethod.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ArrayMultidi.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ArrayTipe.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/BreakContinue.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/BreakContinueLabell.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Collections.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ElvisOperatorr.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/FungsiDenganNilai.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/FungsiEkspresi.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/FungsiLambda.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/FungsiMath.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/FungsiTanpaNilai.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/KalkulatorWhen.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/KalkulatorrSederhanaa.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ListOff.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Mapp.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/MenggunakanPair.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/MenghitungAkarKuadrat.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/MenghitungluasKelilingLing.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/MutableListOf.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Null.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Operatorrr.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/PenangananEksepsi.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/PenerapanForLoop.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/PenerapanForLopKalku.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/PenerapanWhileLoop.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Percabangan2.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Percabangann.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Perulangann.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ProgramOpera.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Rangess.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ReturnForLoop.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/SafeClas.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Set.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/Whenn.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/kotlin/WhileDoWhile.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -77,60 +32,60 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Kotlin.ArgumenDefaultKt.executor": "Run",
-    "Kotlin.Array2DimenKt.executor": "Run",
-    "Kotlin.ArrayKt.executor": "Run",
-    "Kotlin.ArrayListOfKt.executor": "Run",
-    "Kotlin.ArrayMethodKt.executor": "Run",
-    "Kotlin.ArrayMultidiKt.executor": "Run",
-    "Kotlin.ArrayTipeKt.executor": "Run",
-    "Kotlin.BreakContinueKt.executor": "Run",
-    "Kotlin.BreakContinueLabellKt.executor": "Run",
-    "Kotlin.CollectionsKt.executor": "Run",
-    "Kotlin.ElvisOperatorrKt.executor": "Run",
-    "Kotlin.FungsiDenganNilaiKt.executor": "Run",
-    "Kotlin.FungsiEkspresiKt.executor": "Run",
-    "Kotlin.FungsiLambdaKt.executor": "Run",
-    "Kotlin.FungsiMathKt.executor": "Run",
-    "Kotlin.FungsiTanpaNilaiKt.executor": "Run",
-    "Kotlin.KalkulatorWhenKt.executor": "Run",
-    "Kotlin.KalkulatorrSederhanaaKt.executor": "Run",
-    "Kotlin.ListOffKt.executor": "Run",
-    "Kotlin.MappKt.executor": "Run",
-    "Kotlin.MenggunakanPairKt.executor": "Run",
-    "Kotlin.MenghitungAkarKuadratKt.executor": "Run",
-    "Kotlin.MenghitungluasKelilingLingKt.executor": "Run",
-    "Kotlin.MutableListOfKt.executor": "Run",
-    "Kotlin.NullKt.executor": "Run",
-    "Kotlin.OperatorrrKt.executor": "Run",
-    "Kotlin.PenangananEksepsiKt.executor": "Run",
-    "Kotlin.PenerapanForLoopKt.executor": "Run",
-    "Kotlin.PenerapanForLopKalkuKt.executor": "Run",
-    "Kotlin.PenerapanWhileLoopKt.executor": "Run",
-    "Kotlin.Percabangan2Kt.executor": "Run",
-    "Kotlin.PercabangannKt.executor": "Run",
-    "Kotlin.PerulangannKt.executor": "Run",
-    "Kotlin.ProgramOperaKt (1).executor": "Run",
-    "Kotlin.ProgramOperaKt.executor": "Run",
-    "Kotlin.RangessKt.executor": "Run",
-    "Kotlin.ReturnForLoopKt.executor": "Run",
-    "Kotlin.SafeClasKt.executor": "Run",
-    "Kotlin.SetKt.executor": "Run",
-    "Kotlin.TemplateArayyKt.executor": "Run",
-    "Kotlin.WhennKt.executor": "Run",
-    "Kotlin.WhileDoWhileKt.executor": "Run",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Kotlin.ArgumenDefaultKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.Array2DimenKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ArrayKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ArrayListOfKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ArrayMethodKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ArrayMultidiKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ArrayTipeKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.BreakContinueKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.BreakContinueLabellKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.CollectionsKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ElvisOperatorrKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.FungsiDenganNilaiKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.FungsiEkspresiKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.FungsiLambdaKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.FungsiMathKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.FungsiTanpaNilaiKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.KalkulatorWhenKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.KalkulatorrSederhanaaKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ListOffKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.MappKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.MenggunakanPairKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.MenghitungAkarKuadratKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.MenghitungluasKelilingLingKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.MutableListOfKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.NullKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.OperatorrrKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.PenangananEksepsiKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.PenerapanForLoopKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.PenerapanForLopKalkuKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.PenerapanWhileLoopKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.Percabangan2Kt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.PercabangannKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.PerulangannKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ProgramOperaKt (1).executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ProgramOperaKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.RangessKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ReturnForLoopKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.SafeClasKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.SetKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.TemplateArayyKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.WhennKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.WhileDoWhileKt.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Kotlin.FungsiLambdaKt">
     <configuration name="ArgumenDefaultKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="ArgumenDefaultKt" />
